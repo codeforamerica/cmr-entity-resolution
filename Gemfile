@@ -19,3 +19,5 @@ group :test do
   gem 'rspec-github', '~> 2.4'
   gem 'simplecov', '~> 0.22'
 end
+
+gem 'action_text-trix', '>= 2.1.20'
